@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-05T01:52:58+00:00",
+ "updated": "2026-12-06T00:59:58+00:00",
  "profile": "https://www.instagram.com/putrikamusic/",
  "posts": [
+  {
+   "id": "17979035274141677",
+   "url": "https://www.instagram.com/p/DgjMW9PjEtN/",
+   "caption": "Beautiful moments with beautiful people in Thailand 🇹🇭. Thank you to emcaustralia mixmagasia for the awesome opportunity, inviting us over…",
+   "date": "2026-12-05",
+   "type": "carousel_album",
+   "image": "ig/media/18391963690237729.jpg"
+  },
   {
    "id": "18112147046628723",
    "url": "https://www.instagram.com/p/DgCLG_nHTa9/",
@@ -90,17 +98,20 @@
    "date": "2026-06-01",
    "type": "carousel_album",
    "image": "ig/media/17880383991598225.jpg"
-  },
-  {
-   "id": "18147059248467290",
-   "url": "https://www.instagram.com/p/DW7-XBKFCOo/",
-   "caption": "January highlight ✨ - Study tour with suaraindonesiadance to Indramayu and Bandung in West Java",
-   "date": "2026-04-10",
-   "type": "carousel_album",
-   "image": "ig/media/18094320770332263.jpg"
   }
  ],
  "moments": [
+  {
+   "id": "17979035274141677",
+   "url": "https://www.instagram.com/p/DgjMW9PjEtN/",
+   "caption": "Beautiful moments with beautiful people in Thailand 🇹🇭. Thank you to emcaustralia mixmagasia for the awesome opportunity, inviting us over…",
+   "date": "2026-12-05",
+   "type": "carousel_album",
+   "image": "ig/media/18391963690237729.jpg",
+   "poster": "ig/media/18391963690237729.jpg",
+   "video": "ig/media/18107708318646158.mp4",
+   "videoThumb": "ig/media/18107708318646158_t.jpg"
+  },
   {
    "id": "18112147046628723",
    "url": "https://www.instagram.com/p/DgCLG_nHTa9/",
@@ -177,17 +188,6 @@
    "poster": "ig/media/18065011304466265.jpg",
    "video": "ig/media/18109372921902262.mp4",
    "videoThumb": "ig/media/18109372921902262_t.jpg"
-  },
-  {
-   "id": "18147059248467290",
-   "url": "https://www.instagram.com/p/DW7-XBKFCOo/",
-   "caption": "January highlight ✨ - Study tour with suaraindonesiadance to Indramayu and Bandung in West Java",
-   "date": "2026-04-10",
-   "type": "carousel_album",
-   "image": "ig/media/18094320770332263.jpg",
-   "poster": "ig/media/18094320770332263.jpg",
-   "video": "ig/media/18333417829223504.mp4",
-   "videoThumb": "ig/media/18333417829223504_t.jpg"
   }
  ]
 }
