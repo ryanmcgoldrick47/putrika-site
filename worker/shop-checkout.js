@@ -15,7 +15,7 @@ const RETURN_URL = 'https://putrika.net/?order={CHECKOUT_SESSION_ID}#shop';
 const PRODUCTS = {
   'magnet-wildflower': { name: 'Wildflower bunch fridge magnet', price: 1500, size: 'letter', max: 10 },
   'seeds-billy-buttons': { name: 'Billy buttons seeds (native wildflower)', price: 800, size: 'letter', max: 10, seeds: true },
-  'tote-celestial': { name: 'Celestial tote bag', price: 3500, size: 'parcel', max: 5 },
+  // 'tote-celestial': { name: 'Celestial tote bag', price: 3500, size: 'parcel', max: 5 },  // no stock yet
 };
 
 // Australia Post, posted by Karina. Cents (AUD).
