@@ -475,9 +475,10 @@ class Component extends DCLogic {
   // Shop. Set api + publishableKey to switch checkout on; until then the shop only shows with ?shop=preview.
   // Prices here are for display; the real prices live in worker/shop-checkout.js.
   static SHOP = {
-    live: false,  // flip to true (with live keys) once stock is on hand
+    live: false,  // true = shop on now
+    liveFrom: '2026-12-13T01:00:00+11:00',  // shop switches itself on at this moment (1am Sun 13 Dec, Sydney)
     api: 'https://putrika-shop.ryanmcgoldrick47.workers.dev',
-    publishableKey: 'pk_test_51P90UEFWJjLtn1OGWwjhgzBeOy9RDrZGLOKP150IGAh0iFXo6UlycF5WeUF88z0s2vZRG4JigjdEocvXV1komXhb007dkPc4sc',
+    publishableKey: 'pk_live_51P90UEFWJjLtn1OGkLRyYMlI62tbxjLaQiYf2AhLHMuoMlx4I3iPmGQRkVS0cULMiWA1ZLJdhaliArtpXKe7p3cx00kQNAiscX',
     products: [
       { id: 'magnet-wildflower', name: 'Wildflower bunch magnet', price: 1500, images: ['assets/shop-magnet.jpg'], alt: 'Acrylic fridge magnet shaped like a bunch of wildflowers, with a small putrika tag', blurb: 'A chunky acrylic magnet cut from the Silmara and Rain on Tuesday flowers. About 7.5 cm across.' },
       { id: 'seeds-billy-buttons', name: 'Billy buttons seeds', price: 800, images: ['assets/shop-seeds.jpg', 'assets/shop-seeds-back.jpg'], alt: 'Seed packet with the Slowly cover art, Billy Buttons native wildflower seeds', blurb: 'About 50 seeds of billy buttons, a golden Australian native wildflower, with sowing notes on the back. Can’t be posted to WA or Tasmania.' },
@@ -1092,7 +1093,7 @@ class Component extends DCLogic {
     const lines = SH.products.filter(pr => cart[pr.id]).map(pr => ({ name: loc(pr.name), qty: cart[pr.id], lineText: cart[pr.id] + ' × ' + money(pr.price),
       inc: () => this.setQty(pr.id, cart[pr.id] + 1), dec: () => this.setQty(pr.id, cart[pr.id] - 1), incLabel: '+1 ' + pr.name, decLabel: '−1 ' + pr.name }));
     const count = lines.reduce((a, l) => a + l.qty, 0), sub = SH.products.reduce((a, pr) => a + (cart[pr.id] || 0) * pr.price, 0);
-    const shopVals = { shopOn: !!(SH.live && SH.api && SH.publishableKey) || qs.get('shop') === 'preview' || !!qs.get('order'), shopItems,
+    const shopVals = { shopOn: !!((SH.live || (SH.liveFrom && Date.now() >= Date.parse(SH.liveFrom))) && SH.api && SH.publishableKey) || qs.get('shop') === 'preview' || !!qs.get('order'), shopItems,
       orderOpen: this.state.orderOpen, closeOrder: this.closeOrder, vidPlaying: this.state.vid, vidIdle: !this.state.vid, playVideo: () => this.setState({ vid: true }),
       orderRefText: (this.state.order && this.state.order.ref) ? tx.orderNo + ' ' + this.state.order.ref : tx.orderNo,
       orderMsg: (this.state.order && this.state.order.email) ? tx.thanksEmail.replace('{email}', this.state.order.email) : tx.thanks,
