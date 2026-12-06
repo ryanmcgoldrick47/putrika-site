@@ -73,6 +73,7 @@ export default {
     form.set('return_url', RETURN_URL);
     form.set('shipping_address_collection[allowed_countries][0]', 'AU');
     form.set('phone_number_collection[enabled]', 'false');
+    form.set('adaptive_pricing[enabled]', 'false'); // always charge in AUD, no currency picker
 
     let i = 0, needsParcel = false, hasSeeds = false;
     for (const item of cart.slice(0, 20)) {
